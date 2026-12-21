@@ -1,0 +1,19 @@
+{
+	"folder" : "problem",
+	"type" : "program",
+	"name" : "",
+	"title" : {
+		"zh-cn" : ""
+	},
+	"time limit" : 1.0,
+	"memory limit" : "512 MiB",
+	"partial score" : false,
+	"hide file rows" : false,
+	"compile" : {
+		"cpp" : "-O2 -std=c++14"
+	},
+	"samples" : [],
+	"args" : {},
+	"data" : [],
+	"users" : {}
+}
